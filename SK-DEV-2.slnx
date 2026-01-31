@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SK-DEV-2.AppHost/SK-DEV-2.AppHost.csproj" />
+  <Project Path="SK-DEV-2.ServiceDefaults/SK-DEV-2.ServiceDefaults.csproj" />
+  <Project Path="SK-DEV-2/SK-DEV-2.csproj" />
+</Solution>
